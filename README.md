@@ -1,11 +1,18 @@
 ## 👋 Welcome here!
 
-Hi, i'm Danylo, a Backend Developer passionate about creating **reliable APIs** and solving real problems.
-I enjoy the backend world - working with databases, designing APIs, and figuring out how to make different systems communicate effectively.
-Currently exploring automation through bot development and learning about scalable system architecture.
+Hi, I'm Danylo — a backend developer.  
+I have practical experience working with databases and building small projects, and I'm focused on growing my skills step by step.
+
+### 🔍 Interests
+
+- learning best practices in code organization and security
+- designing and experimenting with new projects
+- exploring concepts that make backend systems more reliable and scalable
+
+### 📌 About Me
 
 - 🏠 Kyiv, Ukraine | 🎓 CS Graduate from Igor Sikorsky KPI
-- 🔧 Hands-on experience with **authentication systems** and API integrations  
+- 🔧 Hands-on experience with **authentication systems** and API integrations
 - 🌱 Continuously learning: currently exploring **design patterns**
 - 🧠 **Problem-solver** with strong curiosity for new technologies and technical challenges
 - 🚀 Seeking opportunities to grow professionally in a collaborative environment
@@ -29,16 +36,16 @@ Currently exploring automation through bot development and learning about scalab
 ### 📫 Contacts
 
 <p align="left">
-  <a href="mailto:danylozhukovskyi377@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=danylozhukovskyi377@gmail.com" target="_blank">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <a href="https://t.me/your_telegram">
+  <a href="https://t.me/Etherwoood">
     <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/>
   </a>
-  <a href="https://discordapp.com/users/your_discord_id">
+  <a href="https://discordapp.com/users/454262419389415434">
     <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
   </a>
-  <a href="https://linkedin.com/in/your-linkedin">
+  <a href="https://www.linkedin.com/in/d-zhukovsky">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
 </p>
